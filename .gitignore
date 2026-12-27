@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Sample logs for task 3 must be in the repository
+!logfile.log
+!broken.log
